@@ -2,6 +2,16 @@
 
 This repository contains all the files for the chapters of the book *App Inventor \& ESP32*: Arduino sketches, App Inventor projects, Fritzing diagrams and extra files.
 
+## The book
+
+<a href="https://www.amazon.com/dp/B0HPPDNDVM"><img src="images/cover.jpg" width="220" alt="App Inventor & ESP32"></a>
+
+The book is available on Amazon in paperback and Kindle editions:
+
+* [English version](https://www.amazon.com/dp/B0HPPDNDVM)
+* [Italian version](https://www.amazon.com/dp/B0HPP5LMHL)
+* [Spanish version](https://www.amazon.com/dp/B0HQ1H3DND)
+
 ## Chapters
 
 |No.|Title|Folder|
@@ -40,6 +50,8 @@ ChapterNN\_Name/
 
 The `extensions/` folder contains the App Inventor extensions (`.aix`) used in the book.
 
+The [`fritzing-parts/`](fritzing-parts/) folder contains the Fritzing parts (`.fzpz`) used in the diagrams that are not in the standard Fritzing library.
+
 ## How to download
 
 * **Latest version**: green **Code** button → **Download ZIP**.
@@ -51,6 +63,7 @@ The `extensions/` folder contains the App Inventor extensions (`.aix`) used in t
 * **App Inventor projects (`.aia`)**: on [ai2.appinventor.mit.edu](https://ai2.appinventor.mit.edu) choose **Projects → Import project (.aia) from my computer**.
 * **Extensions (`.aix`)**: they are usually already included in the `.aia`. If you need one separately, in the Designer use **Extension → Import extension**.
 * **Diagrams (`.fzz`)**: open the file with Fritzing. If you don't have Fritzing, look at the `.png` image in the same folder.
+* **Fritzing parts (`.fzpz`)**: in Fritzing, Parts panel → menu → **Import...** (see [`fritzing-parts/`](fritzing-parts/)).
 
 ## Tested versions
 

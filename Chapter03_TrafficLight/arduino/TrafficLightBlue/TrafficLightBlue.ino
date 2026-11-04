@@ -44,6 +44,7 @@ void setup() {
 void loop() {
   // --- STATE 1: GREEN LIGHT ACTIVE ---
   Serial.println("Status: GREEN Light Active.");
+  SerialBT.print("G"); // Send the current light to the app
   digitalWrite(pinGreen, HIGH);
   digitalWrite(pinYellow, LOW);
   digitalWrite(pinRed, LOW);
@@ -56,6 +57,7 @@ void loop() {
 
   // --- STATE 2: YELLOW LIGHT ACTIVE ---
   Serial.println("Status: YELLOW Light Active.");
+  SerialBT.print("Y"); // Send the current light to the app
   digitalWrite(pinGreen, LOW);
   digitalWrite(pinYellow, HIGH);
   digitalWrite(pinRed, LOW);
@@ -68,6 +70,7 @@ void loop() {
 
   // --- STATE 3: RED LIGHT ACTIVE ---
   Serial.println("Status: RED Light Active.");
+  SerialBT.print("R"); // Send the current light to the app
   digitalWrite(pinGreen, LOW);
   digitalWrite(pinYellow, LOW);
   digitalWrite(pinRed, HIGH);
