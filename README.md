@@ -40,7 +40,7 @@ The book is available on Amazon in paperback and Kindle editions:
 ## Chapter structure
 
 ```
-ChapterNN\_Name/
+ChapterNN_Name/
 ├── README.md        libraries, board and notes for the chapter
 ├── arduino/         sketches (each sketch in its own folder)
 ├── app-inventor/    .aia project
@@ -48,7 +48,7 @@ ChapterNN\_Name/
 └── extra/           images, HTML files, scripts
 ```
 
-The `extensions/` folder contains the App Inventor extensions (`.aix`) used in the book.
+The [`extensions/`](extensions/) folder contains the App Inventor extensions (`.aix`) used in the book.
 
 The [`fritzing-parts/`](fritzing-parts/) folder contains the Fritzing parts (`.fzpz`) used in the diagrams that are not in the standard Fritzing library.
 
