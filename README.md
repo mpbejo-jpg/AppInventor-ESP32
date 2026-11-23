@@ -73,6 +73,8 @@ The [`fritzing-parts/`](fritzing-parts/) folder contains the Fritzing parts (`.f
 |ESP32 board package (Espressif)|3.3.10|
 |Fritzing|1.07|
 
+> **Note:** do not install the ESP32 board package 4.x. Version 4.0 rewrote the BLE library and removed the legacy I2S driver, so the sketches of Chapters 5, 6, 7, 8, 17 (BLE), 19 and 20 (I2S) do not compile. In Boards Manager, select version **3.3.10** from the drop-down list before clicking Install.
+
 ## License
 
 © 2026 Marco Perrone
