@@ -45,8 +45,12 @@ ChapterNN_Name/
 ├── arduino/         sketches (each sketch in its own folder)
 ├── app-inventor/    .aia project
 ├── fritzing/        .fzz diagram and .png image
-└── extra/           images, HTML files, scripts
+├── extra/           images, HTML files, scripts
+├── video/           short video on how the circuit works: who does what
+└── workbook/        exercises and common problems (EN, IT, ES)
 ```
+
+Each [`workbook/`](Chapter01_HelloWorld/workbook/) folder contains the chapter workbook in English, Italian and Spanish (`WORKBOOK_EN.md`, `WORKBOOK_IT.md`, `WORKBOOK_ES.md`): the chapter at a glance, three "Try it yourself" exercises with hidden hints, and a table of common problems with symptom, cause and fix.
 
 The [`extensions/`](extensions/) folder contains the App Inventor extensions (`.aix`) used in the book.
 
